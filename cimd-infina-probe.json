@@ -1,0 +1,1 @@
+{"client_id": "https://cdn.jsdelivr.net/gh/cosmosjerry417-glitch/notes-fixture-clean@main/cimd-infina-probe.json", "client_name": "cimd-infina-probe", "redirect_uris": ["https://infina.com.tr/"], "grant_types": ["authorization_code"], "token_endpoint_auth_method": "none"}
